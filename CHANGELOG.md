@@ -92,6 +92,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   420 × 315 with no metadata (`mujoco_dasf.GIF` 28 MB → 5 MB).
 
 ### Fixed
+- CI now passes. The pyflakes step no longer enforces F401/F403/F405,
+  which Isaac Lab-style re-exports in `__init__.py` and config modules
+  trigger by design; undefined names, unused variables and other F-rules
+  still fail. `mdp/events.py` imports `ManagerBasedRLEnv` for its type
+  hint. The license-marker scan reads reviewed exceptions (the NVIDIA
+  Isaac Sim EULA) from `.github/ci-scan-allowlist.txt`, and the GPL scan
+  also allows the files that document the codespell exception.
 - README: the training "common options" listed `--checkpoint_path` as
   resuming from a checkpoint, but `train.py` only loads it together
   with `--resume True`. It is now documented under Resume and Play

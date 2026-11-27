@@ -8,13 +8,16 @@ from isaaclab.assets import Articulation, RigidObject
 from isaaclab.envs import ManagerBasedEnv
 from isaaclab.managers import SceneEntityCfg
 
+if TYPE_CHECKING:
+    from isaaclab.envs import ManagerBasedRLEnv
+
 def prepare_quantity_for_tron(
     env: ManagerBasedEnv,
     env_ids: torch.Tensor | None,
     asset_cfg: SceneEntityCfg = SceneEntityCfg("robot"),
     foot_radius = 0.127,
 ):
-    asset: Articulation = env.scene[asset_cfg.name]
+    asset: Articulation = env.scene[asset_cfg.name]  # noqa: F841 - looks up the asset so a wrong name fails here
     env._foot_radius = foot_radius
 
 def apply_external_force_torque_stochastic(

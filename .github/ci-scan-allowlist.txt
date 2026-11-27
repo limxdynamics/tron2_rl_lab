@@ -1,0 +1,7 @@
+# Lines allowed by the "License / TODO / proprietary scan" CI step.
+# Format: <file>:<exact line content>, one per line (matched as fixed, whole lines).
+# Each entry is a reviewed, legitimate use of a flagged word, not an unresolved marker.
+# If an allowed line is edited, the scan flags it again and the entry must be re-reviewed.
+README.md:  5.1 independently and accept the NVIDIA proprietary EULA before
+THIRD_PARTY_NOTICES.md:| NVIDIA Isaac Sim (5.1) | Physics + rendering runtime | NVIDIA proprietary EULA | <https://developer.nvidia.com/isaac-sim> |
+CONTRIBUTING.md:grep -rniE 'proprietary|confidential|todo: license|unknown license' \
