@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- English version of the DASF_TRON2A task notes
+  (`exts/bipedal_locomotion/bipedal_locomotion/tasks/locomotion/cfg/DASF_TRON2A/README.md`);
+  the Chinese original moved to `README_zh-CN.md` next to it.
 - Open-source scaffolding: `NOTICE`, `THIRD_PARTY_NOTICES.md`,
   `SECURITY.md`, `CONTRIBUTING.md`, `CHANGELOG.md`.
 - GitHub CI workflow (`.github/workflows/ci.yml`): Python lint

@@ -59,7 +59,7 @@
 
 DASF_TRON2A 的动作向量按固定顺序拼接 10 个下半身和 10 个上半身关节目标；
 实机部署必须使用相同顺序。另见
-[DASF_TRON2A 任务说明](exts/bipedal_locomotion/bipedal_locomotion/tasks/locomotion/cfg/DASF_TRON2A/README.md)。
+[DASF_TRON2A 任务说明](exts/bipedal_locomotion/bipedal_locomotion/tasks/locomotion/cfg/DASF_TRON2A/README_zh-CN.md)。
 
 <p align="center">
   <img src="doc/dasf_actions_zh.png" alt="DASF_TRON2A 动作布局" width="100%" />
